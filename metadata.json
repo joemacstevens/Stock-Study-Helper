@@ -1,0 +1,5 @@
+{
+  "name": "Stock Study Helper",
+  "description": "Given a stock ticker, this application fetches financial fundamentals, computes key financial metrics, and renders a clean, modern fintech one-pager with human-readable summaries.",
+  "requestFramePermissions": []
+}
